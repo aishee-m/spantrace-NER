@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": "invalid_text",
+    "message": "The text field must be a non-blank string."
+  },
+  "request_id": "ef8b2617d89041b2bbdd074e8ed7707f"
+}

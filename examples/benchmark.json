@@ -1,0 +1,160 @@
+{
+  "model": "en_core_web_sm",
+  "model_version": "3.8.0",
+  "span_rules": true,
+  "corpus": "synthetic.jsonl",
+  "documents": 24,
+  "match": "document ID, exact character span, and label",
+  "micro": {
+    "precision": 0.76,
+    "recall": 0.7037,
+    "f1": 0.7308,
+    "true_positives": 38,
+    "false_positives": 12,
+    "false_negatives": 16,
+    "gold_entities": 54,
+    "predicted_entities": 50
+  },
+  "by_label": {
+    "PERSON": {
+      "precision": 0.7143,
+      "recall": 1.0,
+      "f1": 0.8333,
+      "true_positives": 5,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "gold_entities": 5,
+      "predicted_entities": 7
+    },
+    "ORG": {
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6667,
+      "true_positives": 3,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "gold_entities": 5,
+      "predicted_entities": 4
+    },
+    "GPE": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "true_positives": 8,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "gold_entities": 10,
+      "predicted_entities": 8
+    },
+    "LOC": {
+      "precision": 0.4,
+      "recall": 0.6667,
+      "f1": 0.5,
+      "true_positives": 2,
+      "false_positives": 3,
+      "false_negatives": 1,
+      "gold_entities": 3,
+      "predicted_entities": 5
+    },
+    "FAC": {
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "gold_entities": 3,
+      "predicted_entities": 1
+    },
+    "NORP": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "f1": 0.75,
+      "true_positives": 3,
+      "false_positives": 2,
+      "false_negatives": 0,
+      "gold_entities": 3,
+      "predicted_entities": 5
+    },
+    "PRODUCT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "gold_entities": 2,
+      "predicted_entities": 0
+    },
+    "EVENT": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "gold_entities": 2,
+      "predicted_entities": 2
+    },
+    "WORK_OF_ART": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "true_positives": 1,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "gold_entities": 2,
+      "predicted_entities": 2
+    },
+    "LANGUAGE": {
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "true_positives": 1,
+      "false_positives": 0,
+      "false_negatives": 2,
+      "gold_entities": 3,
+      "predicted_entities": 1
+    },
+    "DATE": {
+      "precision": 0.7143,
+      "recall": 0.7143,
+      "f1": 0.7143,
+      "true_positives": 5,
+      "false_positives": 2,
+      "false_negatives": 2,
+      "gold_entities": 7,
+      "predicted_entities": 7
+    },
+    "TIME": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "true_positives": 4,
+      "false_positives": 0,
+      "false_negatives": 1,
+      "gold_entities": 5,
+      "predicted_entities": 4
+    },
+    "MONEY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "gold_entities": 2,
+      "predicted_entities": 2
+    },
+    "PERCENT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "true_positives": 2,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "gold_entities": 2,
+      "predicted_entities": 2
+    }
+  }
+}

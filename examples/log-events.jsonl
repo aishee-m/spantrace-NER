@@ -1,0 +1,2 @@
+{"characters": 74, "duration_ms": 14.87, "entity_count": 5, "event": "entities_extracted", "request_id": "f881747a72884545a443d3036532baba", "status": 200}
+{"duration_ms": 0.14, "error_code": "invalid_text", "event": "request_failed", "request_id": "ef8b2617d89041b2bbdd074e8ed7707f", "status": 400}

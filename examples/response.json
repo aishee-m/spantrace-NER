@@ -1,0 +1,36 @@
+{
+  "count": 5,
+  "entities": [
+    {
+      "end": 9,
+      "label": "DATE",
+      "start": 3,
+      "text": "Monday"
+    },
+    {
+      "end": 20,
+      "label": "PERSON",
+      "start": 11,
+      "text": "Maya Chen"
+    },
+    {
+      "end": 34,
+      "label": "ORG",
+      "start": 25,
+      "text": "Microsoft"
+    },
+    {
+      "end": 45,
+      "label": "GPE",
+      "start": 38,
+      "text": "Seattle"
+    },
+    {
+      "end": 73,
+      "label": "MONEY",
+      "start": 63,
+      "text": "$2 million"
+    }
+  ],
+  "request_id": "f881747a72884545a443d3036532baba"
+}
